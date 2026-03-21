@@ -1,0 +1,6 @@
+﻿priority_rank,priority_level,inventory_id,problem_type,year,field,level,policy_title,mapped_slot_id,source_verification_status,duplicate_with_inventory_id,duplicate_basis,recommended_action,source_url
+1,P0,INV-003,来源待核 / 落位待确认,2022,全行业,省级,江苏省发展改革委等关于印发进一步推进电能替代工作实施方案的通知,2022-全行业-省级-02,待人工补源,,,保留为 2022-全行业-省级 候选，继续补江苏省原始发文页；未补到前不要视为已验证。,https://www.ndrc.gov.cn/fggz/zcssfz/dffz/202208/t20220829_1334064.html
+2,P0,INV-010,疑似重复 / 尚未正常落位,2023,工业,国家级,国家发展改革委等四部门关于促进炼油行业绿色创新高质量发展的指导意见,,已确认官方正文页,INV-012,标题近同、发布日期相同（2023-10-25）、正文同为发改能源〔2023〕1364号，且当前文件名行业分隔错误。,按重复件处理，保留 INV-012，INV-010 可从矩阵候选中剔除。,https://www.ndrc.gov.cn/xxgk/zcfb/tz/202310/t20231025_1361500.html
+4,P1,INV-009,来源待核,2023,交通,省级,江苏省交通运输领域绿色低碳发展实施方案,2023-交通-省级-01,待人工补源,,,继续补正式方案全文或附件；未补到前保留落位但标注待核。,https://jtyst.jiangsu.gov.cn/art/2023/2/10/art_41904_10746791.html
+5,P1,INV-016,来源待核,2024,建筑,国家级,国务院办公厅关于转发国家发展改革委、住房城乡建设部《加快推动建筑领域节能降碳工作方案》的通知,2024-建筑-国家级-01,待人工补源,,,继续补中国政府网或国务院办公厅原始来源；未补到前保持落位待确认。,https://www.xjakt.gov.cn/xjakt/c104905/202403/f4e7906896fe47bdaf3857e17a2e9bf2.shtml
+6,P1,INV-017,来源待核,2024,建筑,省级,河北省人民政府关于印发河北省空气质量持续改善行动计划实施方案的通知,2024-建筑-省级-01,待人工补源,,,继续补河北省政府原始发文页；未补到前保持落位待确认。,https://xy.xinji.gov.cn/article-details/hbprovince_statute/188eb197-8bdc-4434-bfee-09dcc1e96c30
